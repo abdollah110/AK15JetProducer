@@ -1,0 +1,10 @@
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/100057_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/100594_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/103588_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/104170_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/104223_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/104374_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/104495_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/104717_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/104805_ExoHiggs_8b_UL18MiniAOD.root
+root://cms-xrd-global.cern.ch//store/user/abdollah/ExoHiggs/MiniAOD_8bjets_Extra/685426_ExoHiggs_8b_UL18MiniAOD.root

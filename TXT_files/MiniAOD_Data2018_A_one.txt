@@ -1,0 +1,1 @@
+root://cmsxrootd.fnal.gov//store/data/Run2018A/SingleMuon/MINIAOD/UL2018_MiniAODv2-v3/2530000/2BD8D996-5BF7-0748-8EEE-5B624F22567A.root
